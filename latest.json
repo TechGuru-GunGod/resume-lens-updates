@@ -1,4 +1,4 @@
 {
-  "data": "{\"version\":\"1.10.1\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.10.1.bin\",\"sha256\":\"c6f0e4a8b3915814a4a57e12124eb1dc178dd696071468cf35d00427ce27c4b3\",\"size\":1328888,\"notes\":\"Describe what changed\",\"published\":\"2026-12-25T13:07:46.578Z\"}",
-  "signature": "Gl57jac2fKblakFzqi4IpXxuvFSC1q6f4NZrz2VTyuoqatuEmbbmIzpfEV2XQL+bIIYIzcq8mHlfTn8gmbvFAQ=="
+  "data": "{\"version\":\"1.11.0\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.11.0.bin\",\"sha256\":\"f9f9f28d1df0530cf324da2fc537250a6811d1fa6b8c8ee147c02d2c8eead870\",\"size\":1329610,\"code\":\"3c41b2675f9266740283c16259c2d5d43884d7463131adb18b80d327353c3e28\",\"notes\":\"Improvements and fixes.\",\"published\":\"2026-12-25T13:20:37.826Z\"}",
+  "signature": "DgoBEvsT/XYqxrhMDo1Aq0nQBZoiH/lj2BZGhsydZT5gDSyenkqR4FZJ+nzhDnCFQtl1Dp4HEive2ZFWnd+2Bw=="
 }
