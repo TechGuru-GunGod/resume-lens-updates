@@ -1,4 +1,4 @@
 {
-  "data": "{\"version\":\"1.11.0\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.11.0.bin\",\"sha256\":\"f9f9f28d1df0530cf324da2fc537250a6811d1fa6b8c8ee147c02d2c8eead870\",\"size\":1329610,\"code\":\"3c41b2675f9266740283c16259c2d5d43884d7463131adb18b80d327353c3e28\",\"notes\":\"Improvements and fixes.\",\"published\":\"2026-12-25T13:20:37.826Z\"}",
-  "signature": "DgoBEvsT/XYqxrhMDo1Aq0nQBZoiH/lj2BZGhsydZT5gDSyenkqR4FZJ+nzhDnCFQtl1Dp4HEive2ZFWnd+2Bw=="
+  "data": "{\"version\":\"1.11.1\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.11.1.bin\",\"sha256\":\"7f858aeda46bb5a857e2097e63ca7894ace73f6b4f86ff526e2cbaf60d85daf8\",\"size\":1331124,\"code\":\"14c3ba1b20a6dacc8bd5633fbc13928c9aba3b7a6fd0b566edd491545a2cd9b7\",\"notes\":\"Improvements and fixes.\",\"published\":\"2026-12-25T13:37:52.613Z\"}",
+  "signature": "T0q0mbJKgOctj3UJvzT1VfzMR7S6jGhiLILex4EX+DqGYvkdxEpl/7U1cBVOMpqNkBGAiuxBkeSE/vAIXRjIAg=="
 }
