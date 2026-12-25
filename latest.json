@@ -1,4 +1,4 @@
 {
-  "data": "{\"version\":\"1.10.0\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.10.0.bin\",\"sha256\":\"7c4447440435e05cc26397d138969e46e8948fa6bc7fdb80f08ce2595ce78678\",\"size\":1328884,\"notes\":\"New fireworks, a brighter opening screen and automatic updates.\",\"published\":\"2026-12-25T13:04:12.277Z\"}",
-  "signature": "eYdgeQsg2mfeMkhlQmSwLF7ncRR37G4zi+5ywkoQjblnMJbbnI13TCr9qT9mAWAPWfdHn29WBdStG6P5U7ETCA=="
+  "data": "{\"version\":\"1.10.1\",\"runtime\":\"4c7d0929b4c4a609\",\"file\":\"code/1.10.1.bin\",\"sha256\":\"c6f0e4a8b3915814a4a57e12124eb1dc178dd696071468cf35d00427ce27c4b3\",\"size\":1328888,\"notes\":\"Describe what changed\",\"published\":\"2026-12-25T13:07:46.578Z\"}",
+  "signature": "Gl57jac2fKblakFzqi4IpXxuvFSC1q6f4NZrz2VTyuoqatuEmbbmIzpfEV2XQL+bIIYIzcq8mHlfTn8gmbvFAQ=="
 }
